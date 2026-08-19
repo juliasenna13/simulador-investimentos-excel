@@ -4,6 +4,10 @@ Projeto desenvolvido durante o bootcamp **Santander — Excel com IA e Claude**,
 
 > **Aviso:** este projeto possui finalidade exclusivamente educacional. Os resultados são simulações matemáticas baseadas nos dados informados pelo usuário e não constituem recomendação de investimento. Os percentuais de alocação utilizados foram sugeridos pelo professor durante o curso e não foram definidos a partir de uma avaliação financeira individual.
 
+## Arquivo do projeto 
+
+[![Visão geral do simulador de investimentos](./images/visao-geral-simulador.png)](./simulador-de-investimentos.xlsx)
+
 ## Objetivos do projeto
 
 - Calcular uma sugestão de aporte mensal a partir do salário informado.
@@ -14,10 +18,6 @@ Projeto desenvolvido durante o bootcamp **Santander — Excel com IA e Claude**,
 - Sugerir a distribuição do aporte entre seis categorias de FIIs.
 - Apresentar visualmente a composição sugerida da carteira.
 - Aplicar boas práticas de organização, validação, formatação e reutilização de fórmulas no Excel.
-
-## Arquivo do projeto
-
-- [`simulador-de-investimentos.xlsx`](./simulador-de-investimentos.xlsx): planilha principal do simulador.
 
 ## Estrutura da pasta de trabalho
 
@@ -175,6 +175,10 @@ Os percentuais abaixo foram fornecidos pelo professor como premissas didáticas 
 
 A seleção do perfil é controlada por uma validação de dados do tipo lista na célula `C31`. A aba `Base_Perfis` permanece oculta para proteger a experiência do usuário e separar a interface da base de parâmetros.
 
+### Distribuição por perfil
+
+![Distribuição do aporte por tipo de FII](./images/distribuicao-carteira.png)
+
 ## Recursos de Excel aplicados
 
 - Função financeira `FV`/`VF` para projeção com juros compostos.
@@ -217,6 +221,8 @@ Outros recursos de apresentação incluem:
 A aba `Simulador` está protegida para evitar alterações acidentais na lógica do arquivo. As células que contêm fórmulas permanecem bloqueadas, enquanto as células de entrada `D11`, `D12`, `D16`, `D17`, `D18` e `C31` estão desbloqueadas para preenchimento e interação.
 
 A proteção foi configurada **sem senha**, pois o arquivo é um projeto educacional e de portfólio. Dessa forma, o usuário pode consultar ou desproteger a planilha para estudar sua construção, mas recebe uma camada inicial de segurança contra edições involuntárias.
+
+![Fórmulas e proteção das células](./images/formulas-e-protecao.png)
 
 ## Lógica do fluxo de dados
 
