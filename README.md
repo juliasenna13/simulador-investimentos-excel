@@ -284,7 +284,3 @@ Este projeto demonstra capacidade de:
 Desenvolvido por **Júlia Senna Campos** como projeto prático do bootcamp **Santander — Excel com IA e Claude**, oferecido pela DIO.
 
 As regras de distribuição dos perfis de investimento foram sugeridas pelo professor durante o curso. O projeto foi documentado e organizado para apresentação em portfólio profissional.
-
-## Licença
-
-Este repositório é disponibilizado para fins educacionais e de portfólio. Caso deseje adotar uma licença formal de código aberto, inclua posteriormente um arquivo `LICENSE` e atualize esta seção com a licença escolhida.
